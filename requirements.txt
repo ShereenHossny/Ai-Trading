@@ -1,0 +1,6 @@
+crewai
+langchain-community
+pandas
+yfinance
+requests
+streamlit
